@@ -1,50 +1,35 @@
-![João Victor — código, curiosidade e pesquisa](./assets/profile-banner.svg)
+![João Victor: código, curiosidade e pesquisa](./assets/profile-banner.svg)
 
 ### Oi, eu sou o João 👋
 
-Sou bacharel em Ciência da Computação e mestrando em Informática na **PUC-Rio**. Gosto de entender problemas de verdade, experimentar ideias e transformá-las em soluções — combinando desenvolvimento de software, pesquisa e uma boa dose de curiosidade.
+Sou formado em Ciência da Computação pela **UFMA** e mestrando em Informática na **PUC-Rio**. Trabalho com desenvolvimento de software e pesquisa, principalmente em projetos que envolvem dados, inteligência artificial e saúde.
 
-Minha jornada passa por aplicações web, inteligência artificial e projetos que aproximam tecnologia da saúde e da ciência. Por aqui, compartilho um pouco do que venho construindo e aprendendo no caminho.
+Tenho interesse em entender como as coisas funcionam e em usar tecnologia para lidar com problemas que aparecem na prática, seja no laboratório, na área da saúde ou na pesquisa.
 
----
+### 🧭 O que faço
 
-### 🔎 No meu radar
+#### Saúde e software
 
-```text
-CONSTRUIR   →  aplicações e sistemas com Laravel, React e Python
-EXPLORAR    →  inteligência artificial, agentes e dados
-PESQUISAR   →  tecnologia aplicada a desafios reais
-```
+Trabalho no desenvolvimento da plataforma **SOFIA**, voltada ao apoio de profissionais de saúde em teleconsultorias, no contexto da **UFMA** e da **FOUSP**. Minha atuação envolve aplicações web, APIs e recursos de inteligência artificial.
 
-### 🧩 Onde as ideias encontram a prática
+#### Computação e pesquisa no LCP
 
-- **Ciência e laboratório** — trabalho com projetos de tecnologia ligados ao **Laboratório de Controle de Parasitas (LCP)**, incluindo soluções para apoiar a gestão e a pesquisa.
-- **Tecnologia e saúde** — atuo em projetos no contexto da **UFMA** e da **FAOSP**, explorando como sistemas e dados podem apoiar o trabalho em saúde.
-- **Pesquisa e aprendizado** — no mestrado, sigo investigando ideias e ferramentas que conectam computação, dados e inteligência artificial.
+No **Laboratório de Controle de Parasitas**, participo de projetos que combinam programação, dados e visão computacional para apoiar pesquisas biológicas. Entre eles estão análises de imagens e vídeos relacionadas a carrapatos, além de ferramentas para auxiliar o trabalho do laboratório.
 
-### 🧪 Projetos e experimentos públicos
+#### Mestrado
 
-<table>
-  <tr>
-    <td width="50%">
-      <strong><a href="https://github.com/joaovictormachados/laravel-react-full-stack">Laravel + React</a></strong><br />
-      Um espaço para experimentar desenvolvimento web com Laravel e React.
-    </td>
-    <td width="50%">
-      <strong><a href="https://github.com/joaovictormachados/Inteligencia-Artificial">Inteligência Artificial</a></strong><br />
-      Estudos da disciplina de IA, incluindo uma simulação com agentes exploradores em Python.
-    </td>
-  </tr>
-</table>
+Na PUC-Rio, estudo privacidade em sistemas com modelos de linguagem, especialmente em contextos que envolvem saúde e dados sensíveis. Também tenho interesse em agentes de IA, memória e avaliação de modelos, e venho explorando **dataspaces** e compartilhamento de dados.
 
-<sub>Nem tudo que construo está público por aqui. Estou organizando mais projetos e estudos para compartilhar aos poucos.</sub>
+### 🛠️ Tecnologias que fazem parte do meu trabalho
 
-### 🛠️ Ferramentas pelo caminho
+<p>
+  <img src="https://img.shields.io/badge/Python-1d3345?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Laravel-1d3345?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/React-1d3345?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/SQL-1d3345?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/OpenCV-1d3345?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/TensorFlow-1d3345?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Docker-1d3345?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+</p>
 
-`Python` · `Laravel` · `React` · `PHP` · `JavaScript` · `Git`
-
----
-
-💬 **Vamos conversar?** Me encontra no [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-victor-abreu-machado-580893266/) ou por aqui no GitHub.
-
-<sub>Feito de curiosidade, café e algumas boas horas de debugging. ☕</sub>
+📫 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-victor-abreu-machado-580893266/)
