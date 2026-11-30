@@ -16,7 +16,9 @@ Gosto de explorar desde a parte prática de construir uma aplicação até as pe
 
 #### 🩺 SOFIA e saúde digital
 
-Trabalho no desenvolvimento da plataforma SOFIA, no contexto da UFMA e da FOUSP. Atuo com aplicações web, APIs e funcionalidades voltadas à teleconsultoria e ao apoio de profissionais de saúde.
+O **SOFIA** é uma plataforma de telessaúde que apoia profissionais da atenção primária em suas dúvidas e atividades de teleconsultoria. Ela reúne ferramentas para organizar solicitações, acompanhar teleconsultorias e facilitar o acesso a informações que auxiliam o cuidado em saúde.
+
+Trabalho no desenvolvimento da plataforma no contexto da **UFMA** e da **FOUSP**, com aplicações web, APIs e fluxos de teleconsultoria. Também atuo com recursos de inteligência artificial e busca semântica para recuperar informações relevantes e apoiar a elaboração de respostas.
 
 #### 🔬 Laboratório de Controle de Parasitos
 
