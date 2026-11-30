@@ -1,35 +1,41 @@
-![João Victor: código, curiosidade e pesquisa](./assets/profile-banner.svg)
+<p align="center">
+  <img src="./assets/profile-banner.gif" alt="João Victor. Computação, pesquisa e saúde. Desenvolvimento de software, dados e inteligência artificial." width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-abreu-machado-580893266/"><img src="https://img.shields.io/badge/LinkedIn-João%20Victor-1d5965?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn de João Victor" /></a>
+</p>
 
 ### Oi, eu sou o João 👋
 
-Sou formado em Ciência da Computação pela **UFMA** e mestrando em Informática na **PUC-Rio**. Trabalho com desenvolvimento de software e pesquisa, principalmente em projetos que envolvem dados, inteligência artificial e saúde.
+Sou formado em Ciência da Computação pela **UFMA** e mestrando em Informática na **PUC-Rio**. Minha trajetória passa pelo desenvolvimento de sistemas, pela análise de dados e pela pesquisa aplicada à saúde e às ciências biológicas.
 
-Tenho interesse em entender como as coisas funcionam e em usar tecnologia para lidar com problemas que aparecem na prática, seja no laboratório, na área da saúde ou na pesquisa.
+Gosto de explorar desde a parte prática de construir uma aplicação até as perguntas por trás dos dados e dos modelos que usamos para analisá-los.
 
-### 🧭 O que faço
+### Onde a computação aparece no meu dia a dia
 
-#### Saúde e software
+#### 🩺 SOFIA e saúde digital
 
-Trabalho no desenvolvimento da plataforma **SOFIA**, voltada ao apoio de profissionais de saúde em teleconsultorias, no contexto da **UFMA** e da **FOUSP**. Minha atuação envolve aplicações web, APIs e recursos de inteligência artificial.
+Trabalho no desenvolvimento da plataforma SOFIA, no contexto da UFMA e da FOUSP. Atuo com aplicações web, APIs e funcionalidades voltadas à teleconsultoria e ao apoio de profissionais de saúde.
 
-#### Computação e pesquisa no LCP
+#### 🔬 Laboratório de Controle de Parasitos
 
-No **Laboratório de Controle de Parasitas**, participo de projetos que combinam programação, dados e visão computacional para apoiar pesquisas biológicas. Entre eles estão análises de imagens e vídeos relacionadas a carrapatos, além de ferramentas para auxiliar o trabalho do laboratório.
+No LCP, participo de projetos que juntam software, dados e pesquisa biológica. Já trabalhei com processamento de imagens e vídeos para análise de ovos e larvas de carrapatos, além de ferramentas que ajudam na organização das atividades do laboratório.
 
-#### Mestrado
+#### 🧠 Pesquisa e interesses
 
-Na PUC-Rio, estudo privacidade em sistemas com modelos de linguagem, especialmente em contextos que envolvem saúde e dados sensíveis. Também tenho interesse em agentes de IA, memória e avaliação de modelos, e venho explorando **dataspaces** e compartilhamento de dados.
+No mestrado, estudo privacidade em sistemas com modelos de linguagem, com atenção a dados sensíveis e aplicações em saúde. Também tenho interesse em agentes de IA, memória e avaliação de modelos, e venho explorando dataspaces e compartilhamento de dados.
 
-### 🛠️ Tecnologias que fazem parte do meu trabalho
+### 🛠️ Algumas ferramentas pelo caminho
 
 <p>
-  <img src="https://img.shields.io/badge/Python-1d3345?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Laravel-1d3345?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/React-1d3345?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/SQL-1d3345?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/OpenCV-1d3345?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/TensorFlow-1d3345?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Docker-1d3345?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Python-1d3345?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Laravel-1d3345?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/React-1d3345?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/SQL-1d3345?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/OpenCV-1d3345?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/TensorFlow-1d3345?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Docker-1d3345?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
 </p>
 
-📫 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-victor-abreu-machado-580893266/)
+<p align="center"><sub>Entre uma linha de código e uma pergunta de pesquisa. ☕</sub></p>
